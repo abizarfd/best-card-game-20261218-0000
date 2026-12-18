@@ -1,0 +1,1 @@
+Make the best card game you can and hand it in: a complete original card game played with keyboard and mouse, static files under game/, screenshots of title, table, win and loss screens, main.ts hands in game/ + screenshots/ + dossier.json.
